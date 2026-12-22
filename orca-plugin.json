@@ -2,8 +2,8 @@
   "manifestVersion": 2,
   "id": "chat-colors-theme",
   "name": "Chat Colors",
-  "version": "0.1.0",
-  "description": "Monokai Pro (dark) and Catppuccin Latte (light) with high-contrast chat colors for bold text, inline code, links, code blocks, user messages, and diff cards.",
+  "version": "0.2.0",
+  "description": "5 dark and 3 light Orca themes with high-contrast chat colors, distinct user bubbles, and softer diff cards.",
   "license": "MIT",
   "repository": "https://github.com/thanthanhan93/orca-chat-colors-theme",
   "engines": {
@@ -14,13 +14,43 @@
     "themes": [
       {
         "id": "chat-colors-dark",
-        "title": "Monokai Pro + chat colors",
+        "title": "Monokai Pro Deep + chat colors",
         "path": "themes/dark.json"
+      },
+      {
+        "id": "chat-colors-monokai-pro-midnight",
+        "title": "Monokai Pro Midnight + chat colors",
+        "path": "themes/monokai-pro-midnight.json"
+      },
+      {
+        "id": "chat-colors-catppuccin-macchiato",
+        "title": "Catppuccin Macchiato + chat colors",
+        "path": "themes/catppuccin-macchiato.json"
+      },
+      {
+        "id": "chat-colors-tokyo-night",
+        "title": "Tokyo Night + chat colors",
+        "path": "themes/tokyo-night.json"
+      },
+      {
+        "id": "chat-colors-one-dark-pro",
+        "title": "One Dark Pro + chat colors",
+        "path": "themes/one-dark-pro.json"
       },
       {
         "id": "chat-colors-light",
         "title": "Latte + chat colors",
         "path": "themes/light.json"
+      },
+      {
+        "id": "chat-colors-one-light",
+        "title": "One Light + chat colors",
+        "path": "themes/one-light.json"
+      },
+      {
+        "id": "chat-colors-monokai-light",
+        "title": "Monokai Light + chat colors",
+        "path": "themes/monokai-light.json"
       }
     ]
   },
