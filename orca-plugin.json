@@ -1,0 +1,31 @@
+{
+  "manifestVersion": 2,
+  "id": "chat-colors-theme",
+  "name": "Chat Colors",
+  "version": "0.1.0",
+  "description": "Monokai Pro (dark) and Catppuccin Latte (light) with high-contrast chat colors for bold text, inline code, links, code blocks, user messages, and diff cards.",
+  "license": "MIT",
+  "repository": "https://github.com/thanthanhan93/orca-chat-colors-theme",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "chat-colors-dark",
+        "title": "Monokai Pro + chat colors",
+        "path": "themes/dark.json"
+      },
+      {
+        "id": "chat-colors-light",
+        "title": "Latte + chat colors",
+        "path": "themes/light.json"
+      }
+    ]
+  },
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "Side-by-side preview of Monokai Pro (dark) and Latte (light) chat colors with bold text, inline code, links, code block, and diff card"
+  }
+}
