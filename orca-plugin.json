@@ -56,6 +56,6 @@
   },
   "cover": {
     "path": "images/cover.png",
-    "alt": "Side-by-side preview of Monokai Pro (dark) and Latte (light) chat colors with bold text, inline code, links, code block, and diff card"
+    "alt": "Preview grid of all 8 Chat Colors themes (5 dark and 3 light) showing chat bubbles, bold text, inline code, links, code blocks, and diff cards"
   }
 }
